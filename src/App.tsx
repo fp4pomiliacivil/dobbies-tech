@@ -1,4 +1,4 @@
-import { HeroScene } from './components/HeroScene'
+import { HeroScene, PortfolioShowcase } from './components/HeroScene'
 
 const steps = [
   {
@@ -169,6 +169,10 @@ export default function App() {
 
         <div className="relative z-10 mx-auto flex min-h-screen max-w-6xl flex-col justify-end px-4 pb-12 pt-32 sm:px-6 sm:pb-16">
           <div className="mx-auto w-full max-w-3xl text-center">
+            <p className="mb-3 text-xs font-semibold uppercase tracking-[0.2em] text-slate-500">
+              Real sites. Real clients. Live right now.
+            </p>
+            <PortfolioShowcase />
             <p className="mb-4 inline-flex items-center gap-2 rounded-full border border-sky-500/30 bg-ink-950/60 px-4 py-1.5 text-sm font-medium text-sky-400 shadow-lg shadow-sky-500/10 backdrop-blur-md">
               <span className="h-1.5 w-1.5 animate-pulse rounded-full bg-sky-400" />
               100% free to start — no risk
